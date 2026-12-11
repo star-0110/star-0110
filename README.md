@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/g4sCZhKykg1z2/giphy.gif" width="480" alt="Tony Stark">
+  <img src="https://media.giphy.com/media/g4sCZhKykg1z2/giphy.gif" width="700" alt="Tony Stark">
 </div>
 
 ## Socials:
