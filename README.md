@@ -1,4 +1,3 @@
-https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYW51MTIwOGF3dm1hcm8wbTk0cTBvZ2Q1NGdqeHJ2N3R5dHBlZng3dCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/NSq34AeZ2v2N5Iv5P5/giphy.gif
 
 ## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/habiba-elnahas)
